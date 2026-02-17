@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Modded Cookie Clicker</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://esm.sh/three",
+        "nipplejs": "https://esm.sh/nipplejs"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div id="game-container">
+        <!-- Main Game Area -->
+        <div id="main-area">
+            <div id="stats">
+                <h1 id="cookie-count">0 cookies</h1>
+                <p id="cps-display">per second: 0</p>
+            </div>
+            
+            <div id="cookie-wrapper">
+                <img src="cookie.png" id="big-cookie" alt="Cookie">
+            </div>
+        </div>
+
+        <!-- Shop Area -->
+        <div id="shop-area">
+            <h2>Shop</h2>
+            <div id="upgrades-list">
+                <!-- Upgrades will be injected here -->
+            </div>
+        </div>
+
+        <!-- Mod Panel Toggle -->
+        <button id="mod-panel-toggle">MOD MENU</button>
+
+        <!-- Mod Panel -->
+        <div id="mod-panel" class="hidden">
+            <div id="mod-panel-header">
+                <h3>Developer Mod Menu</h3>
+                <button id="close-mod-panel">×</button>
+            </div>
+            <div class="mod-section">
+                <label>Set Cookies:</label>
+                <input type="text" id="mod-set-cookies" placeholder="Enter amount">
+            </div>
+            <div class="mod-section">
+                <label>Auto-Clicker CPS:</label>
+                <input type="text" id="mod-set-cps" placeholder="Enter speed">
+            </div>
+            <div id="mod-upgrades-config">
+                <!-- Mod config for each upgrade injected here -->
+            </div>
+        </div>
+    </div>
+
+    <div id="crash-screen" class="hidden">
+        <div class="crash-content">
+            <h1>FATAL ERROR</h1>
+            <p>Memory limit exceeded: Graham's Number detected.</p>
+            <p>System integrity compromised...</p>
+            <div id="glitch-text"></div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
